@@ -132,7 +132,7 @@
       ignores = [ "nils-testing" ];
       signing = {
         format = "openpgp";
-        signByDefault = true;
+        signByDefault = false;
       };
     };
 
