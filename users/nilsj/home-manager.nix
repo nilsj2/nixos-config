@@ -164,9 +164,10 @@
           soft-wrap.enable = true;
           line-number = "relative";
           scrolloff = 3;
+          rulers = [80 100 120];
 
           auto-save = {
-            after-delay.enable = true;
+            after-delay.enable = false;
             after-delay.timeout = 150;
           };
         };
