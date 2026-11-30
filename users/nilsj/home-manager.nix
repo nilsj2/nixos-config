@@ -441,7 +441,7 @@
       ]
       ++ (lib.optionals (!isWSL) [
         wl-clipboard
-        librewolf
+        firefox-esr
         thunderbird-esr
         gnome-pomodoro
         libreoffice-qt6-fresh
