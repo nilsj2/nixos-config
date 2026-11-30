@@ -186,22 +186,20 @@
         theme = "light:Ayu Light,dark:Ayu";
         font-size = 11;
         keybind = [
-          "ctrl+a>h=goto_split:left"
-          "ctrl+a>l=goto_split:right"
-          "ctrl+a>j=goto_split:down"
-          "ctrl+a>k=goto_split:up"
+          "ctrl+s>h=goto_split:left"
+          "ctrl+s>l=goto_split:right"
+          "ctrl+s>j=goto_split:down"
+          "ctrl+s>k=goto_split:up"
 
-          "ctrl+r>h=resize_split:left,50"
-          "ctrl+r>l=resize_split:right,50"
-          "ctrl+r>j=resize_split:down,50"
-          "ctrl+r>k=resize_split:up,50"
-
-          "ctrl+a>p=jump_to_prompt:-1"
-          "ctrl+a>n=jump_to_prompt:1"
+          "ctrl+s>p=jump_to_prompt:-1"
+          "ctrl+s>n=jump_to_prompt:1"
 
           "shift+arrow_up=scroll_page_lines:-1"
           "shift+arrow_down=scroll_page_lines:1"
         ];
+        notify-on-command-finish="unfocused";
+        notify-on-command-finish-action="notify";
+        notify-on-command-finish-after="1m";
       };
     };
 
