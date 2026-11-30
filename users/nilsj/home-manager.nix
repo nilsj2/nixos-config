@@ -316,7 +316,6 @@
   };
 
   services = {
-    tldr-update.enable = true;
     gpg-agent = {
       enable = true;
       enableSshSupport = true;
@@ -412,7 +411,7 @@
       with pkgs;
       [
         lazygit
-        tldr
+        tlrc
         tree
         fastfetch
         ripgrep
