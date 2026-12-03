@@ -5,7 +5,7 @@
     localBinInPath = true;
     variables = {
       CLICOLOR = "1";
-      ZIG_BUILD_ERROR_STYLE = "minimal_clear";
+      ZIG_BUILD_ERROR_STYLE = "verbose_clear";
     };
   };
 
