@@ -356,12 +356,7 @@
           { app_id = "librewolf"; }
           { app_id = "org.qutebrowser.qutebrowser"; }
         ];
-        "2: mail" = [
-          {
-            app_id = "com.mitchellh.ghostty";
-            title = "aerc";
-          }
-        ];
+        "2: mail" = [ { app_id = "thunderbird"; } ];
         "4: anki" = [ { app_id = "anki"; } ];
         "6: steam" = [ { class = "steam"; } ];
         "7: talk" = [ { app_id = "vesktop"; } ];
