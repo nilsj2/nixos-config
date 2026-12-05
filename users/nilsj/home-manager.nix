@@ -300,6 +300,24 @@
         "video/*" = "vlc.desktop";
         "application/pdf" = "org.kde.okular.desktop";
 
+        "x-scheme-handler/mailto" = "thunderbird.desktop";
+        "x-scheme-handler/mid" = "thunderbird.desktop";
+        "message/rfc822" = "thunderbird.desktop";
+        "x-scheme-handler/net.thunderbird" = "thunderbird.desktop";
+        "x-scheme-handler/http" = "firefox-esr.desktop";
+        "text/html" = "firefox-esr.desktop";
+        "application/xhtml+xml" = "firefox-esr.desktop";
+        "x-scheme-handler/https" = "firefox-esr.desktop";
+        "x-scheme-handler/news" = "thunderbird.desktop";
+        "x-scheme-handler/snews" = "thunderbird.desktop";
+        "x-scheme-handler/nntp" = "thunderbird.desktop";
+        "x-scheme-handler/feed" = "thunderbird.desktop";
+        "application/rss+xml" = "thunderbird.desktop";
+        "application/x-extension-rss" = "thunderbird.desktop";
+        "x-scheme-handler/webcal" = "thunderbird.desktop";
+        "x-scheme-handler/webcals" = "thunderbird.desktop";
+        "text/calendar" = "thunderbird.desktop";
+        "application/x-extension-ics" = "thunderbird.desktop";
       };
     };
 
