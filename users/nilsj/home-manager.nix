@@ -425,7 +425,7 @@
         tokei
         poop
         nixfmt-tree
-        gdb
+        lldb
         file
         jq
         xxd
