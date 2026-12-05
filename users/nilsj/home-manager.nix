@@ -421,7 +421,7 @@
         ripgrep
         fd
         bat
-        btop
+        htop
         tokei
         poop
         nixfmt-tree
