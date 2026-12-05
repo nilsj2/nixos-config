@@ -47,6 +47,14 @@
   programs.sway = {
     enable = true;
     wrapperFeatures.gtk = true;
+    extraPackages = with pkgs; [
+      brightnessctl
+      grim
+      pulseaudio
+      swayidle
+      swaylock
+      wmenu
+    ];
   };
   services.gnome.gnome-keyring.enable = true;
   security.polkit.enable = true;
