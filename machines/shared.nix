@@ -63,6 +63,25 @@
   services.desktopManager.gnome.enable = true;
   services.displayManager.gdm.enable = true;
 
+  environment.gnome.excludePackages = with pkgs; [
+    decibels
+    epiphany
+    gnome-calculator
+    gnome-calendar
+    gnome-connections
+    gnome-console
+    gnome-contacts
+    gnome-font-viewer
+    gnome-logs
+    gnome-maps
+    gnome-music
+    gnome-weather
+    papers
+    showtime
+    simple-scan
+    yelp
+  ];
+
   # Enable sound.
   services.pipewire = {
     enable = true;
