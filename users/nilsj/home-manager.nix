@@ -446,7 +446,7 @@
         wl-clipboard
         firefox-esr
         thunderbird-esr
-        libreoffice-qt-stable
+        libreoffice-stable
         hunspell
         hunspellDicts.en_GB-large
         hunspellDicts.sv_SE
