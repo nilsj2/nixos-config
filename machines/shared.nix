@@ -64,6 +64,7 @@
   services.displayManager.gdm.enable = true;
 
   environment.gnome.excludePackages = with pkgs; [
+    gnome-tour
     decibels
     epiphany
     gnome-calculator
