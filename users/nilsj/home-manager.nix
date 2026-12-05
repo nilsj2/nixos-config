@@ -164,7 +164,11 @@
           soft-wrap.enable = true;
           line-number = "relative";
           scrolloff = 3;
-          rulers = [80 100 120];
+          rulers = [
+            80
+            100
+            120
+          ];
 
           auto-save = {
             after-delay.enable = false;
@@ -197,9 +201,9 @@
           "shift+arrow_up=scroll_page_lines:-1"
           "shift+arrow_down=scroll_page_lines:1"
         ];
-        notify-on-command-finish="unfocused";
-        notify-on-command-finish-action="notify";
-        notify-on-command-finish-after="1m";
+        notify-on-command-finish = "unfocused";
+        notify-on-command-finish-action = "notify";
+        notify-on-command-finish-after = "1m";
       };
     };
 
@@ -295,6 +299,7 @@
         "audio/*" = "vlc.desktop";
         "video/*" = "vlc.desktop";
         "application/pdf" = "org.kde.okular.desktop";
+
       };
     };
 
@@ -431,7 +436,6 @@
         w3m
         trash-cli
         rclone
-        gcr
         playerctl
         brightnessctl
         rofi
@@ -443,7 +447,7 @@
         firefox-esr
         thunderbird-esr
         gnome-pomodoro
-        libreoffice-qt6-fresh
+        libreoffice-qt-stable
         hunspell
         hunspellDicts.en_GB-large
         hunspellDicts.sv_SE
