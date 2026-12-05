@@ -6,6 +6,7 @@
     variables = {
       CLICOLOR = "1";
       ZIG_BUILD_ERROR_STYLE = "verbose_clear";
+      GTK_IM_MODULE = "simple";
     };
   };
 
@@ -13,11 +14,6 @@
   programs.gnupg.agent = {
     enable = true;
     pinentryPackage = pkgs.pinentry-qt;
-  };
-
-  i18n.inputMethod = {
-    enable = true;
-    type = "ibus";
   };
 
   # Configure custom keyboard layout and caps-backspace remapping
