@@ -116,7 +116,10 @@
       };
     };
 
-    direnv.enable = true;
+    direnv = {
+      enable = true;
+      nix-direnv.enable = true;
+    };
 
     git = {
       enable = true;
@@ -129,7 +132,7 @@
         help.autocorrect = true;
         merge.conflictStyle = "zdiff3";
       };
-      ignores = [ "nils-testing" ];
+      ignores = [ "nils-testing" ".direnv" ];
       signing = {
         format = "openpgp";
         signByDefault = false;
@@ -437,7 +440,6 @@
         htop
         tokei
         poop
-        nixfmt-tree
         lldb
         file
         jq
