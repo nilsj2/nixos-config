@@ -154,6 +154,7 @@
         "..." = "cd ../..";
         "...." = "cd ../../..";
         cdd = "cd (mktemp -d)";
+        clc = "cloc --vcs git .";
       };
       functions = {
         zigdir = "zig any list-installed | grep (zig version) | sed 's/^[^ ]*\\t//'";
