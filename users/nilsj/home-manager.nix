@@ -132,7 +132,10 @@
         help.autocorrect = true;
         merge.conflictStyle = "zdiff3";
       };
-      ignores = [ "nils-testing" ".direnv" ];
+      ignores = [
+        "nils-testing"
+        ".direnv"
+      ];
       signing = {
         format = "openpgp";
         signByDefault = false;
