@@ -156,6 +156,12 @@
         cdd = "cd (mktemp -d)";
         clc = "cloc --vcs git .";
       };
+
+      binds = {
+        "alt-t".erase = true;
+        "alt-t".command = "fish_commandline_prepend tldr";
+      };
+
       functions = {
         zigdir = "zig any list-installed | grep (zig version) | sed 's/^[^ ]*\\t//'";
         fish_greeting = "";
