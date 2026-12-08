@@ -251,8 +251,8 @@
         theme = "light:Ayu Light,dark:Ayu";
         font-size = 11;
         keybind = [
-          "ctrl+p=jump_to_prompt:-1"
-          "ctrl+n=jump_to_prompt:1"
+          "ctrl+shift+p=jump_to_prompt:-1"
+          "ctrl+shift+n=jump_to_prompt:1"
 
           "shift+arrow_up=scroll_page_lines:-1"
           "shift+arrow_down=scroll_page_lines:1"
