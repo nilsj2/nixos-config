@@ -34,12 +34,12 @@
         ];
       };
 
-      nixosConfigurations.thinkpad-t480 = mkSystem "thinkpad-t480" {
+      nixosConfigurations.t480 = mkSystem "t480" {
         system = "x86_64-linux";
         user = "nilsj";
       };
 
-      nixosConfigurations.legion-y520 = mkSystem "legion-y520" {
+      nixosConfigurations.y520 = mkSystem "y520" {
         system = "x86_64-linux";
         user = "nilsj";
         nvidia = true;

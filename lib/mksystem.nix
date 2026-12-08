@@ -17,6 +17,7 @@ let
   isNvidiaGPU = nvidia;
 
   machineConfig = ../machines/${name}.nix;
+  machineHardwareConfig = ../machines/hardware/${name}.nix;
   userOSConfig = ../users/${user}/nixos.nix;
   userHMConfig = ../users/${user}/home-manager.nix;
 
@@ -34,6 +35,7 @@ nixpkgs.lib.nixosSystem rec {
       { networking.hostName = name; }
 
       machineConfig
+      machineHardwareConfig
       userOSConfig
 
       home-manager.nixosModules.home-manager
