@@ -18,6 +18,11 @@
     randomizedDelaySec = "15min";
   };
 
+  nix.optimise = {
+    automatic = true;
+    dates = "weekly";
+  };
+
   system.autoUpgrade = {
     enable = true;
     flags = [
