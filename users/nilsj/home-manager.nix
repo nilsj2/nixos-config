@@ -245,13 +245,8 @@
         theme = "light:Ayu Light,dark:Ayu";
         font-size = 11;
         keybind = [
-          "ctrl+s>h=goto_split:left"
-          "ctrl+s>l=goto_split:right"
-          "ctrl+s>j=goto_split:down"
-          "ctrl+s>k=goto_split:up"
-
-          "ctrl+s>p=jump_to_prompt:-1"
-          "ctrl+s>n=jump_to_prompt:1"
+          "ctrl+p=jump_to_prompt:-1"
+          "ctrl+n=jump_to_prompt:1"
 
           "shift+arrow_up=scroll_page_lines:-1"
           "shift+arrow_down=scroll_page_lines:1"
