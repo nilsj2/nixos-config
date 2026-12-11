@@ -541,7 +541,7 @@
         vlc
         kdePackages.okular
       ])
-      ++ (lib.optionals (isNvidiaGPU) [
+      ++ (lib.optionals isNvidiaGPU [
         prismlauncher
       ]);
 
