@@ -399,6 +399,25 @@
       enableSshSupport = true;
       pinentry.package = pkgs.pinentry-qt;
     };
+
+    darkman = {
+      enable = !isWSL;
+      settings = {
+        lat = 63.8;
+        lng = 20.3;
+      };
+      scripts = {
+        gtk-theme = ''
+          if [ "$1" = "dark" ]; then
+            ${pkgs.dconf}/bin/dconf write \
+                /org/gnome/desktop/interface/color-scheme "'prefer-dark'"
+          else
+            ${pkgs.dconf}/bin/dconf write \
+                /org/gnome/desktop/interface/color-scheme "'prefer-light'"
+          fi
+        '';
+      };
+    };
   };
 
   wayland.windowManager.sway = {
