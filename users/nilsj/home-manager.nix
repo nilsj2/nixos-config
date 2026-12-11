@@ -540,6 +540,7 @@
         hunspellDicts.sv_SE
         vlc
         kdePackages.okular
+        ladybird
       ])
       ++ (lib.optionals isNvidiaGPU [
         prismlauncher
