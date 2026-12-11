@@ -260,6 +260,7 @@
         notify-on-command-finish = "unfocused";
         notify-on-command-finish-action = "notify";
         notify-on-command-finish-after = "1m";
+        shell-integration-features = "ssh-env, ssh-terminfo";
       };
     };
 
