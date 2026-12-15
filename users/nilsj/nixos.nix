@@ -54,7 +54,6 @@
   };
   services.gnome.gnome-keyring.enable = true;
   security.polkit.enable = true;
-  services.displayManager.defaultSession = "gnome";
 
   security.pam.services = {
     swaylock.enableGnomeKeyring = true;
