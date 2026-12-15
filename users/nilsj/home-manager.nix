@@ -355,7 +355,6 @@
       defaultApplications = {
         "audio/*" = "vlc.desktop";
         "video/*" = "vlc.desktop";
-        "application/pdf" = "org.kde.okular.desktop";
 
         "x-scheme-handler/mailto" = "thunderbird.desktop";
         "x-scheme-handler/mid" = "thunderbird.desktop";
@@ -509,25 +508,17 @@
         fastfetch
         ripgrep
         fd
-        bat
         htop
         tokei
         poop
-        lldb
         file
         jq
-        xxd
+        busybox
         wget
-        zip
-        unzip
         libsecret
-        w3m
-        trash-cli
         rclone
         playerctl
         brightnessctl
-        rofi
-        poppler-utils
         viu
       ]
       ++ (lib.optionals (!isWSL) [
@@ -539,8 +530,6 @@
         hunspellDicts.en_GB-large
         hunspellDicts.sv_SE
         vlc
-        kdePackages.okular
-        ladybird
       ])
       ++ (lib.optionals isNvidiaGPU [
         prismlauncher
