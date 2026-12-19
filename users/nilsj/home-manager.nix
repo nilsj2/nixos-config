@@ -514,6 +514,7 @@
         file
         jq
         busybox
+        less
         wget
         libsecret
         rclone
