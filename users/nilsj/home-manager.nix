@@ -220,7 +220,10 @@
       enable = true;
       defaultEditor = true;
       settings = {
-        theme = "ayu_light";
+        theme = {
+          light = "ayu_light";
+          dark = "ayu_dark";
+        };
         editor = {
           soft-wrap.enable = true;
           line-number = "relative";
