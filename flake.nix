@@ -23,17 +23,8 @@
       mkSystem = import ./lib/mksystem.nix {
         inherit nixpkgs home-manager inputs;
       };
-      pkgs = import nixpkgs { system = "x86_64-linux"; };
     in
     {
-      formatter.x86_64-linux = pkgs.nixfmt-tree;
-      devShells.x86_64-linux.default = pkgs.mkShellNoCC {
-        buildInputs = with pkgs; [
-          nixd
-          treefmt
-        ];
-      };
-
       nixosConfigurations.t480 = mkSystem "t480" {
         system = "x86_64-linux";
         user = "nilsj";
