@@ -381,18 +381,27 @@
     };
 
     # Workaround for: https://github.com/nix-community/home-manager/pull/9030
-    configFile."aerc/binds.conf" = {
-      target = "aerc/binds.conf"; # I can't make this work without this.
-      text = lib.strings.concatStrings [
-        (builtins.readFile ./aerc/default-binds.conf)
-        ''
-          [messages]
-          d = :read<Enter>:mv Trash<Enter>
+    configFile = {
+      "aerc/binds.conf" = {
+        target = "aerc/binds.conf"; # I can't make this work without this.
+        text = lib.strings.concatStrings [
+          (builtins.readFile ./aerc/default-binds.conf)
+          ''
+            [messages]
+            d = :read<Enter>:mv Trash<Enter>
 
-          [messages:folder=Trash]
-          d = :delete-message<Enter>
-        ''
-      ];
+            [messages:folder=Trash]
+            d = :delete-message<Enter>
+          ''
+        ];
+      };
+      "tlrc/config.toml" = {
+        target = "tlrc/config.toml";
+        text = ''
+          [cache]
+          auto_update = false
+        '';
+      };
     };
   };
 
